@@ -1,19 +1,23 @@
+[general]
+# Ajusta la ruta a tu usuario (o elimina la línea para iniciar en el home)
+working_directory = "C:\\Users\\htrsa"
 
 # Kanagawa Dragon inspired Alacritty configuration
 [window]
 padding = { x = 20, y = 20}
 option_as_alt = "Both"
-opacity = 0.98
+dynamic_title = false
+opacity = 1.0
 startup_mode = "Maximized"  # Hace que la terminal siempre se abra maximizada
 
 [colors.primary]
 # background = "#1f1f28"  # Fondo oscuro (sumiInk2)
-background = "#262624" 
+background = "#262624"
 foreground = "#DCD7BA"  # Texto principal (oldWhite)
 
 [colors.cursor]
 #cursor = "#f87070"      # Un rojo vibrante (rubyRed)
-cursor = "#3a3a40"   # Un amarillo más calido, tirando a transparente
+cursor = "#3a3a40"   # Un amarillo mas calido, tirando a transparente
 text = "#DCD7BA"        # Texto del cursor (oldWhite)
 
 [colors.selection]
@@ -52,18 +56,23 @@ color = "#E29ECA"       # Color adicional (un rosa suave)
 size = 14
 
 [font.normal]
+# Debe ser una Nerd Font; si no, los glifos del prompt salen como cuadros
 family = "FiraCode Nerd Font Mono"
 
 [env]
 TERM = "xterm-256color"
 
 [terminal.shell]
-program = "C:\\Program Files\\PowerShell\\7\\pwsh.exe"
-args = ["-NoLogo"]  
+# `pwsh` funciona tanto con la instalación MSI como con la de Store/MSIX.
+# No uses "C:\Program Files\PowerShell\7\pwsh.exe" con la versión de Store.
+program = "pwsh"
+args = ["-NoLogo"]
+
+[terminal]
+osc52 = "CopyPaste"
 
 [keyboard]
 bindings = [
 { key = "C", mods = "Control|Shift", action = "Copy" },
 { key = "V", mods = "Control", action = "Paste" },
 ]
-

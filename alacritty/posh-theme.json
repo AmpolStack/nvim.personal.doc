@@ -7,7 +7,7 @@
         {
           "foreground": "#F2E2B1",
           "style": "plain",
-          "template":"\ue795 @{{ .UserName }} <##FFEEFF>\ue349</> ",
+          "template":"\ue795 @{{ .UserName }} <#FFEEFF>\ue349</> ",
           "type": "session"
         },
         {
